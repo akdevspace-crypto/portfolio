@@ -1,0 +1,178 @@
+.booking {
+    padding: var(--sp-24) var(--sp-6);
+    background: var(--clr-white);
+}
+
+.booking__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.booking__grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: var(--sp-12);
+    align-items: center;
+}
+
+.clinic-badge {
+    display: inline-flex;
+    padding: var(--sp-2) var(--sp-4);
+    background: rgba(27, 154, 170, 0.1);
+    color: var(--clr-secondary);
+    border-radius: var(--radius-sm);
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--sp-6);
+}
+
+.whatsapp-prompt {
+    margin-top: var(--sp-10);
+    padding: var(--sp-6);
+    background: var(--clr-bg-alt);
+    border-radius: var(--radius-md);
+    border-left: 4px solid #25D366;
+}
+
+.whatsapp-prompt p {
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-semibold);
+    color: var(--clr-text-muted);
+    margin-bottom: var(--sp-3);
+}
+
+.whatsapp-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    color: #128C7E !important;
+    border-color: #25D366 !important;
+}
+
+.whatsapp-btn:hover {
+    background: rgba(37, 211, 102, 0.05) !important;
+}
+
+.booking__form-card {
+    padding: var(--sp-10);
+    box-shadow: var(--shadow-xl);
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-5);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-4);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-2);
+}
+
+.form-group label {
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
+    color: var(--clr-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    height: 48px;
+    padding: 0 var(--sp-4);
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius-sm);
+    font-size: var(--fs-base);
+    color: var(--clr-text);
+    background: var(--clr-white);
+    transition: all var(--transition-fast);
+}
+
+.form-group textarea {
+    height: auto;
+    padding: var(--sp-4);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--clr-secondary);
+    box-shadow: 0 0 0 3px rgba(27, 154, 170, 0.1);
+}
+
+.form-disclaimer {
+    font-size: var(--fs-xs);
+    color: var(--clr-text-light);
+    text-align: center;
+    margin-top: var(--sp-4);
+}
+
+.booking__success {
+    text-align: center;
+    max-width: 540px;
+    margin: 0 auto;
+    padding: var(--sp-12);
+}
+
+.booking__success-icon {
+    width: 80px;
+    height: 80px;
+    background: rgba(59, 178, 115, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--sp-8);
+}
+
+.booking__success h3 {
+    font-family: var(--ff-heading);
+    font-size: var(--fs-2xl);
+    color: var(--clr-primary);
+    margin-bottom: var(--sp-4);
+}
+
+.booking__success p {
+    color: var(--clr-text-muted);
+    margin-bottom: var(--sp-8);
+}
+
+@media (max-width: 1024px) {
+    .booking__grid {
+        grid-template-columns: 1fr;
+        gap: var(--sp-12);
+        text-align: center;
+    }
+
+    .booking__info {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .whatsapp-prompt {
+        border-left: none;
+        border-top: 4px solid #25D366;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .booking__form-card {
+        padding: var(--sp-6);
+    }
+}

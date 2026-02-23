@@ -1,0 +1,84 @@
+.clinic {
+    padding: var(--sp-24) var(--sp-6);
+    background: var(--clr-bg-alt);
+}
+
+.clinic__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.clinic__grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--sp-8);
+    align-items: flex-start;
+}
+
+.clinic__map {
+    height: 100%;
+}
+
+.clinic__details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-6);
+}
+
+.clinic__info-card {
+    padding: var(--sp-8);
+}
+
+.clinic__info-title {
+    font-size: var(--fs-md);
+    font-weight: var(--fw-bold);
+    color: var(--clr-primary);
+    margin-bottom: var(--sp-6);
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+}
+
+.clinic__hours,
+.clinic__contact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-3);
+}
+
+.clinic__hours li,
+.clinic__contact li {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--fs-base);
+    color: var(--clr-text-muted);
+}
+
+.clinic__contact li {
+    flex-direction: column;
+    gap: var(--sp-1);
+    justify-content: flex-start;
+}
+
+.clinic__contact-label {
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
+    color: var(--clr-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.clinic__contact a {
+    color: var(--clr-primary);
+    font-weight: var(--fw-semibold);
+}
+
+.clinic__contact a:hover {
+    color: var(--clr-secondary);
+}
+
+@media (max-width: 1024px) {
+    .clinic__grid {
+        grid-template-columns: 1fr;
+    }
+}

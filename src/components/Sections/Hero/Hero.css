@@ -1,0 +1,280 @@
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: calc(var(--nav-height) + var(--sp-12)) var(--sp-6) var(--sp-8);
+    position: relative;
+    background: linear-gradient(180deg, var(--clr-bg) 0%, var(--clr-white) 100%);
+    overflow: hidden;
+    /* Overrides for global section styles in index.css */
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.hero__background-ecg {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 300px;
+    transform: translateY(-50%);
+    opacity: 0.1;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.heartbeat {
+    width: 100%;
+    height: 100%;
+}
+
+.hero__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--sp-12);
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.hero__label {
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-semibold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--clr-secondary);
+    margin-bottom: var(--sp-4);
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+}
+
+.hero__label::before {
+    content: '';
+    width: 24px;
+    height: 2px;
+    background: var(--clr-secondary);
+}
+
+.hero__title {
+    font-size: var(--fs-4xl);
+    font-weight: var(--fw-bold);
+    color: var(--clr-primary);
+    line-height: 1.15;
+    margin-bottom: var(--sp-6);
+}
+
+.hero__title-accent {
+    color: var(--clr-secondary);
+    font-style: italic;
+}
+
+.hero__subtitle {
+    font-size: var(--fs-md);
+    color: var(--clr-text-light);
+    line-height: 1.8;
+    max-width: 540px;
+    margin-bottom: var(--sp-8);
+}
+
+.hero__emergency {
+    margin-bottom: var(--sp-10);
+    display: flex;
+    align-items: center;
+}
+
+.emergency-tag {
+    background: rgba(27, 154, 170, 0.1);
+    color: var(--clr-secondary);
+    padding: var(--sp-2) var(--sp-4);
+    border-radius: var(--radius-sm);
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-bold);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-2);
+}
+
+.hero__actions {
+    display: flex;
+    gap: var(--sp-4);
+    margin-bottom: var(--sp-12);
+}
+
+/* Portrait Block */
+.hero__portrait {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero__portrait-frame {
+    width: 440px;
+    height: 540px;
+    border-radius: 24px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: 0 30px 60px rgba(15, 61, 62, 0.08);
+    background: var(--clr-bg-alt);
+    margin-bottom: var(--sp-8);
+}
+
+.hero__portrait-frame:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 40px 80px rgba(15, 61, 62, 0.15);
+}
+
+.hero__portrait-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Hospital Affiliation */
+.hospital-badge {
+    position: absolute;
+    top: var(--sp-6);
+    left: var(--sp-6);
+    background: var(--clr-white);
+    padding: var(--sp-2) var(--sp-4);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-md);
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
+    color: var(--clr-primary);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+}
+
+/* Relocated Trust Stats */
+.hero__trust {
+    display: flex;
+    justify-content: space-between;
+    padding-top: var(--sp-6);
+    border-top: 1px solid var(--clr-border);
+    width: 100%;
+    max-width: 440px;
+}
+
+.hero__trust-item {
+    text-align: center;
+}
+
+.hero__trust-number {
+    font-family: var(--ff-heading);
+    font-size: var(--fs-xl);
+    font-weight: var(--fw-bold);
+    color: var(--clr-primary);
+    display: block;
+}
+
+.hero__trust-label {
+    font-size: var(--fs-xs);
+    color: var(--clr-text-light);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+@media (max-width: 1024px) {
+    .hero__container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: var(--sp-12);
+    }
+
+    .hero__label {
+        justify-content: center;
+    }
+
+    .hero__subtitle {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero__emergency {
+        justify-content: center;
+    }
+
+    .hero__actions {
+        justify-content: center;
+    }
+
+    .hero__portrait-frame {
+        width: 380px;
+        height: 480px;
+    }
+
+    .hero__trust {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero__portrait-frame {
+        width: 100%;
+        max-width: 320px;
+        height: 400px;
+    }
+
+    .hero__actions {
+        flex-direction: column;
+    }
+
+    .hero__actions .btn {
+        width: 100%;
+    }
+
+    .hero__trust {
+        flex-wrap: wrap;
+        gap: var(--sp-4);
+        justify-content: center;
+    }
+}
+
+/* Hospital Logos Strip */
+.hero__logos {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-4);
+    margin-top: var(--sp-8);
+}
+
+.hero__logos-label {
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
+    color: var(--clr-text-light);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.hero__logos-grid {
+    display: flex;
+    gap: var(--sp-10);
+    opacity: 0.6;
+}
+
+.hero__logo-text {
+    font-family: var(--ff-heading);
+    font-size: var(--fs-base);
+    font-weight: var(--fw-bold);
+    color: var(--clr-primary);
+}
+
+@media (max-width: 1024px) {
+    .hero__logos {
+        align-items: center;
+    }
+
+    .hero__logos-grid {
+        justify-content: center;
+        gap: var(--sp-6);
+    }
+}

@@ -1,0 +1,80 @@
+.feature-cards {
+    position: relative;
+    z-index: 10;
+    margin-top: -100px;
+    /* Overlap hero */
+}
+
+.feature-cards__container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+.feature-card {
+    background: var(--white);
+    padding: 48px 40px;
+    border-radius: 20px;
+    box-shadow: var(--shadow-deep);
+    transition: all 0.6s var(--ease-clinical);
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 40px 100px rgba(22, 42, 94, 0.2);
+}
+
+.feature-card--featured {
+    transform: scale(1.03);
+    z-index: 2;
+    background: var(--white);
+    border: 1px solid rgba(35, 64, 142, 0.05);
+}
+
+.feature-card--featured:hover {
+    transform: scale(1.05) translateY(-8px);
+}
+
+.card-tag {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--royal-blue);
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    font-family: var(--ff-heading);
+    font-size: 26px;
+    color: var(--deep-navy);
+    margin-bottom: 16px;
+}
+
+.feature-card p {
+    font-size: 15px;
+    color: var(--slate);
+    line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+    .feature-cards {
+        margin-top: 40px;
+    }
+
+    .feature-cards__container {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .feature-card--featured {
+        transform: none;
+    }
+
+    .feature-card--featured:hover {
+        transform: translateY(-8px);
+    }
+}

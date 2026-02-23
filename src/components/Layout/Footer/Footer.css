@@ -1,0 +1,117 @@
+.footer {
+    background: linear-gradient(180deg, var(--clr-primary) 0%, #0a2b2c 100%);
+    padding: var(--sp-20) var(--sp-6) var(--sp-8);
+    color: var(--clr-white);
+}
+
+.footer__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.footer__top {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: var(--sp-16);
+    padding-bottom: var(--sp-12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer__logo {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    font-family: var(--ff-heading);
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-bold);
+    color: var(--clr-white);
+    margin-bottom: var(--sp-3);
+}
+
+.footer__tagline {
+    font-size: var(--fs-sm);
+    color: var(--clr-soft);
+    opacity: 0.85;
+    font-style: italic;
+    max-width: 280px;
+    line-height: 1.5;
+}
+
+.footer__links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--sp-8);
+}
+
+.footer__col h4 {
+    font-family: var(--ff-body);
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
+    color: var(--clr-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-bottom: var(--sp-6);
+}
+
+.footer__col a {
+    display: block;
+    font-size: var(--fs-sm);
+    color: var(--clr-white);
+    opacity: 0.7;
+    padding: var(--sp-2) 0;
+    transition: all var(--transition-fast);
+}
+
+.footer__col a:hover {
+    color: var(--clr-secondary);
+    opacity: 1;
+    transform: translateX(4px);
+}
+
+.footer__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: var(--sp-10);
+    font-size: var(--fs-xs);
+    color: var(--clr-white);
+    opacity: 0.5;
+}
+
+.footer__legal {
+    display: flex;
+    gap: var(--sp-6);
+}
+
+.footer__legal a {
+    color: var(--clr-white);
+    transition: color var(--transition-fast);
+}
+
+.footer__legal a:hover {
+    color: var(--clr-secondary);
+}
+
+@media (max-width: 1024px) {
+    .footer__top {
+        grid-template-columns: 1fr;
+        gap: var(--sp-12);
+    }
+
+    .footer__tagline {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer__links {
+        grid-template-columns: 1fr;
+        gap: var(--sp-10);
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        gap: var(--sp-6);
+        text-align: center;
+    }
+}
