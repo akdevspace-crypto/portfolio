@@ -24,7 +24,7 @@ const About = () => {
                         viewport={{ once: true }}
                     >
                         <div className="about__image-frame">
-                            <img src="./public/op.png" alt="Clinical Excellence" />
+                            <img src="./op.png" alt="Clinical Excellence" />
                         </div>
                         <div className="experience-badge">
                             <span className="experience-badge__years">22+</span>
@@ -89,3 +89,4 @@ const About = () => {
 };
 
 export default About;
+
