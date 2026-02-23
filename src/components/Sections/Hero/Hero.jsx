@@ -56,7 +56,7 @@ const Hero = () => {
                     transition={{ duration: 0.4 }}
                 >
                     <div className="hero__portrait-frame">
-                        <img src="./public/hero.png" alt="Doctor Portrait" className="hero__portrait-img" />
+                        <img src="./hero.png" alt="Doctor Portrait" className="hero__portrait-img" />
                     </div>
 
                     <div className="hero__portrait-badge hospital-badge">
@@ -85,3 +85,4 @@ const Hero = () => {
 };
 
 export default Hero;
+
